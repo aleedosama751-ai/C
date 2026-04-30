@@ -50,7 +50,7 @@ int main() {
         write(&cb,name[i]);
     }
     if (hasError) {
-        printf("\nerror (10 chars).\n", SIZE);
+        printf("\nerror 10 chars\n", SIZE);
  } else {
         printf("result: ");
         while (!isEmpty(&cb)) {
